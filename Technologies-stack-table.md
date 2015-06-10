@@ -1,3 +1,5 @@
+##Technologies
+
 | Name      |     Reason to use      |  Alternative |
 |:-----------:|:----------------------:|:-------------:|
 | Angular | powerful and popular | Durandal/Knockout/Angular/Ember/React|
@@ -15,3 +17,10 @@ and ...
 
 - Git, Github, git-flow, 
 - Console `=)` (cmd), Sublime Text 3, SourceTree
+
+##Approaches
+
+- SPA (single page application)
+- desktop first (mobile app for Android is planning to release)
+- graseful degradation
+- material design
