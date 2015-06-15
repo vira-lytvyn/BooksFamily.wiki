@@ -1,3 +1,12 @@
+**ЛЬВІВСЬКИЙ НАЦІОНАЛЬНИЙ УНІВЕРСИТЕТ ІМЕНІ ІВАНА ФРАНКА**   
+**ФАКУЛЬТЕТ ЕЛЕКТРОНІКИ**   
+**КАФЕДРА РАДІОФІЗИКИ ТА КОМП’ЮТЕРНИХ ТЕХНОЛОГІЙ**   
+
+Пояснювальна записка до магістерської (кваліфікаційної) роботи **МАГІСТРА**   
+на тему: **“Розробка Веб-орієнтованої системи для управління персональними колекціями друкованих видань”**
+
+Львів – 2015
+
 **Анотація**   
 до магістерської роботи на тему   
 «Розробка веб-орієнтованої системи для управління персональними колекціями друкованих видань»
@@ -19,3 +28,4 @@ The paper briefly considered the most important scientific work in the field of 
 Master's research concerns the phenomenon of network society, considering both the classical theory of social networks and their current status. Also the importance of modern social media tools for library information society are considered.
 
 The paper contains an analytical description of the most popular modern approaches to software design and characteristics of tools required to build the high-quality and reliable system.
+
